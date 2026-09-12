@@ -1,9 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
-// ─────────────────────────────────────────────
-// 🔧 PASTE YOUR SUPABASE CREDENTIALS HERE
-// ─────────────────────────────────────────────
+
 const SUPABASE_URL = "https://lvqogogqserlrqksrrpb.supabase.co";
 
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx2cW9nb2dxc2VybHJxa3NycnBiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0NTUxMDQsImV4cCI6MjA5MjAzMTEwNH0.qhbdqp3BbPX69-acvFUXixNh8rd1kTnaNJTp9bU-7Vs";
@@ -418,33 +416,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* Supabase Setup Guide
-        <div style={{marginTop:28,background:"#0d1117",border:"1px solid #1e2a3a",borderRadius:18,overflow:"hidden"}}>
-          <div style={{padding:"14px 18px",borderBottom:"1px solid #1e2a3a",display:"flex",alignItems:"center",gap:8}}>
-            <span style={{fontSize:16}}>⚡</span>
-            <span style={{fontSize:13,fontWeight:700,color:"#3498db"}}>Supabase Setup Guide</span>
-            <span style={{fontSize:10,color:"#555",marginLeft:"auto",fontFamily:"'Space Mono',monospace"}}>~5 min</span>
-          </div>
-          <div style={{padding:"16px 18px",display:"flex",flexDirection:"column",gap:16}}>
-            {[
-              {step:"1",color:"#f5a623",title:"Create a free Supabase project",body:"Go to supabase.com → New Project → pick a name and password."},
-              {step:"2",color:"#2ecc71",title:"Run this SQL in the SQL Editor",sql:`create table fare_reports (\n  id uuid default gen_random_uuid() primary key,\n  route_from text not null,\n  route_to text not null,\n  transport_type text not null,\n  reported_fare integer,\n  action text not null,\n  created_at timestamptz default now()\n);\n\nalter table fare_reports enable row level security;\n\ncreate policy "Anyone can insert"\n  on fare_reports for insert to anon\n  with check (true);\n\ncreate policy "Anyone can read"\n  on fare_reports for select to anon\n  using (true);`},
-              {step:"3",color:"#9b59b6",title:"Enable Realtime on the table",body:"Supabase Dashboard → Table Editor → fare_reports → toggle Realtime ON."},
-              {step:"4",color:"#3498db",title:"Add your credentials to the app",body:"Project Settings → API → copy Project URL and anon/public key → paste into SUPABASE_URL and SUPABASE_ANON_KEY at the top of this file."},
-            ].map(s=>(
-              <div key={s.step} style={{display:"flex",gap:12}}>
-                <div style={{width:26,height:26,borderRadius:"50%",background:`${s.color}22`,border:`1px solid ${s.color}44`,display:"flex",alignItems:"center",justifyContent:"center",fontSize:11,color:s.color,fontWeight:700,flexShrink:0,marginTop:1}}>{s.step}</div>
-                <div style={{flex:1}}>
-                  <div style={{fontSize:13,fontWeight:600,color:"#ccc",marginBottom:s.body||s.sql?4:0}}>{s.title}</div>
-                  {s.body&&<div style={{fontSize:12,color:"#666",lineHeight:1.6}}>{s.body}</div>}
-                  {s.sql&&<pre style={{margin:0,background:"#0a0a18",border:"1px solid #1e1e3a",borderRadius:8,padding:"10px 12px",fontSize:10,color:"#7fba00",overflowX:"auto",lineHeight:1.7,fontFamily:"'Space Mono',monospace"}}>{s.sql}</pre>}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>*/}
-
-        <div style={{textAlign:"center",marginTop:20,color:"#333",fontSize:10,fontFamily:"'Space Mono',monospace"}}>
+        <div style={{textAlign:"center",marginTop:20,color:"#bbb",fontSize:10,fontFamily:"'Space Mono',monospace"}}>
           Community-reported fares · Always confirm with your driver
         </div>
       </div>
