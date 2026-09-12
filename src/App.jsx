@@ -18,12 +18,12 @@ const TRANSPORT_TYPES = [
 ];
 
 const SEED_ROUTES = [
-  { from: "Ikeja",     to: "Lagos Island",   danfo: 500, brt: 300, keke: null, korope: 400, uber: 2800 },
+  { from: "Ikeja",     to: "CMS",            danfo: 500, brt: 300, keke: null, korope: null, uber: 2800 },
   { from: "Lekki",     to: "Victoria Island",danfo: 200, brt: null,keke: 300,  korope: 250, uber: 1200 },
   { from: "Surulere",  to: "CMS",            danfo: 300, brt: 250, keke: 400,  korope: 280, uber: 1800 },
   { from: "Oshodi",    to: "Apapa",          danfo: 400, brt: 350, keke: null, korope: 380, uber: 2200 },
-  { from: "Yaba",      to: "Obalende",       danfo: 250, brt: 200, keke: 350,  korope: 220, uber: 1500 },
-  { from: "Ajah",      to: "Lekki Phase 1",  danfo: 300, brt: null,keke: 400,  korope: 280, uber: 1600 },
+  { from: "Yaba",      to: "Obalende",       danfo: 250, brt: 200, keke: null, korope: 220, uber: 1500 },
+  { from: "Ajah",      to: "Lekki Phase 1",  danfo: 300, brt: null,keke: null,  korope: 280, uber: 1600 },
   { from: "Ikorodu",   to: "Mile 12",        danfo: 600, brt: 450, keke: null, korope: 550, uber: 3500 },
   { from: "Festac",    to: "Marina",         danfo: 450, brt: 350, keke: null, korope: 400, uber: 2500 },
   { from: "Agege",     to: "Ojota",          danfo: 350, brt: 300, keke: 450,  korope: 320, uber: 2000 },
